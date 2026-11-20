@@ -1,0 +1,8 @@
+# generated outputs and the CropAndWeed copy are never committed (CropAndWeed may not be redistributed)
+work/
+cropandweed-dataset/
+runs/
+wandb/
+*.pt
+__pycache__/
+*.pyc

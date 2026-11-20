@@ -1,0 +1,22 @@
+{
+ "test_images": 772,
+ "weed_detections": 8060,
+ "crop_detections": 2682,
+ "yolov8n_test": {
+  "precision": 0.7684339651200891,
+  "recall": 0.726800220394134,
+  "mAP50": 0.7863474265701577,
+  "mAP50-95": 0.5443690961131641,
+  "mAP50-95_Crop": 0.6632570936861442,
+  "mAP50-95_Weed": 0.42548109854018434
+ },
+ "whole_plant_rate": {
+  "Z0 (grounded region >= 90% of tight crop)": 0.993424317617866,
+  "Z1 (grounded region >= 80% of weed box)": 0.99863523573201,
+  "Z2 (grounded region >= 80% of weed box)": 0.9323821339950372,
+  "Z3 (grounded region >= 80% of weed box)": 0.607196029776675,
+  "FT (grounded region >= 80% of weed box)": 0.0
+ },
+ "FT_median_region_area_vs_box": 0.00634999992325902,
+ "KP_no_detection_count": 1
+}

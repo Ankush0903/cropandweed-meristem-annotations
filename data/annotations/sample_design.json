@@ -1,0 +1,725 @@
+{
+ "description": "Stratified random sample of YOLOv8n-detected broadleaf weeds in the CropAndWeed test split (see README). plant_id = 0-based row index in CropAndWeed data/bboxes/CropAndWeed/<image>.csv; det_id = index of the matched detection of our YOLOv8n detector in that image.",
+ "params": {
+  "run": "meristem-context",
+  "n_plants": 100,
+  "max_per_image": 2,
+  "min_diag": 40,
+  "seed": 0
+ },
+ "size_cuts_box_diagonal_px": [
+  72.12951284984715,
+  152.1479134013927
+ ],
+ "population_size": 2456,
+ "population_count_per_stratum": {
+  "at_center/large": 277,
+  "at_center/medium": 482,
+  "at_center/small": 693,
+  "placed/large": 542,
+  "placed/medium": 336,
+  "placed/small": 126
+ },
+ "plants": [
+  {
+   "image": "ave-0325-0011.jpg",
+   "det_id": 49,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 4
+  },
+  {
+   "image": "vwg-0401-0011.jpg",
+   "det_id": 6,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 17
+  },
+  {
+   "image": "ave-0325-0010.jpg",
+   "det_id": 2,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 68
+  },
+  {
+   "image": "vwg-1309-0005.jpg",
+   "det_id": 0,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 10
+  },
+  {
+   "image": "ave-0325-0007.jpg",
+   "det_id": 21,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 44
+  },
+  {
+   "image": "vwg-0793-0016.jpg",
+   "det_id": 15,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 14
+  },
+  {
+   "image": "ave-0325-0007.jpg",
+   "det_id": 18,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 38
+  },
+  {
+   "image": "ave-0325-0008.jpg",
+   "det_id": 1,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 10
+  },
+  {
+   "image": "vwg-0520-0001.jpg",
+   "det_id": 19,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 47
+  },
+  {
+   "image": "ave-0325-0010.jpg",
+   "det_id": 0,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 20
+  },
+  {
+   "image": "vwg-0416-0008.jpg",
+   "det_id": 11,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 4
+  },
+  {
+   "image": "ave-0325-0020.jpg",
+   "det_id": 4,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 14
+  },
+  {
+   "image": "ave-0325-0009.jpg",
+   "det_id": 15,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 60
+  },
+  {
+   "image": "vwg-0793-0015.jpg",
+   "det_id": 0,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 19
+  },
+  {
+   "image": "ave-0325-0009.jpg",
+   "det_id": 4,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 65
+  },
+  {
+   "image": "vwg-0520-0002.jpg",
+   "det_id": 1,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 44
+  },
+  {
+   "image": "vwg-0416-0013.jpg",
+   "det_id": 7,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 7
+  },
+  {
+   "image": "ave-0325-0011.jpg",
+   "det_id": 18,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 71
+  },
+  {
+   "image": "ave-0134-0019.jpg",
+   "det_id": 4,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 10
+  },
+  {
+   "image": "vwg-0012-0012.jpg",
+   "det_id": 9,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 19
+  },
+  {
+   "image": "vwg-0416-0023.jpg",
+   "det_id": 5,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0793-0017.jpg",
+   "det_id": 1,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 3
+  },
+  {
+   "image": "vwg-0012-0012.jpg",
+   "det_id": 5,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 13
+  },
+  {
+   "image": "vwg-0012-0015.jpg",
+   "det_id": 3,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 19
+  },
+  {
+   "image": "ave-0325-0008.jpg",
+   "det_id": 28,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 42
+  },
+  {
+   "image": "vwg-0520-0008.jpg",
+   "det_id": 27,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 19
+  },
+  {
+   "image": "vwg-1179-0013.jpg",
+   "det_id": 12,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 5
+  },
+  {
+   "image": "vwg-0509-0015.jpg",
+   "det_id": 12,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 10
+  },
+  {
+   "image": "vwg-0012-0008.jpg",
+   "det_id": 23,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 27
+  },
+  {
+   "image": "ave-0134-0020.jpg",
+   "det_id": 35,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 10
+  },
+  {
+   "image": "vwg-0509-0008.jpg",
+   "det_id": 59,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 56
+  },
+  {
+   "image": "vwg-0513-0005.jpg",
+   "det_id": 3,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 7
+  },
+  {
+   "image": "ave-0325-0012.jpg",
+   "det_id": 9,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 66
+  },
+  {
+   "image": "ave-0325-0003.jpg",
+   "det_id": 53,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 69
+  },
+  {
+   "image": "vwg-0821-0017.jpg",
+   "det_id": 22,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 14
+  },
+  {
+   "image": "vwg-1309-0002.jpg",
+   "det_id": 8,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 22
+  },
+  {
+   "image": "ave-0325-0002.jpg",
+   "det_id": 21,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 30
+  },
+  {
+   "image": "ave-0319-0009.jpg",
+   "det_id": 8,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 16
+  },
+  {
+   "image": "vwg-1220-0012.jpg",
+   "det_id": 0,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 12
+  },
+  {
+   "image": "vwg-0840-0007.jpg",
+   "det_id": 3,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 5
+  },
+  {
+   "image": "vwg-0509-0012.jpg",
+   "det_id": 45,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 46
+  },
+  {
+   "image": "vwg-0793-0020.jpg",
+   "det_id": 19,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 10
+  },
+  {
+   "image": "vwg-0698-0003.jpg",
+   "det_id": 4,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 4
+  },
+  {
+   "image": "ave-0134-0019.jpg",
+   "det_id": 11,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 3
+  },
+  {
+   "image": "vwg-0785-0004.jpg",
+   "det_id": 5,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0683-0004.jpg",
+   "det_id": 6,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 18
+  },
+  {
+   "image": "ave-0325-0028.jpg",
+   "det_id": 4,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 4
+  },
+  {
+   "image": "ave-0134-0017.jpg",
+   "det_id": 6,
+   "stem_type": "at_center",
+   "size": "small",
+   "plant_id": 6
+  },
+  {
+   "image": "vwg-1290-0014.jpg",
+   "det_id": 7,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 3
+  },
+  {
+   "image": "ave-0149-0009.jpg",
+   "det_id": 10,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 12
+  },
+  {
+   "image": "vwg-0509-0001.jpg",
+   "det_id": 2,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0416-0013.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 13
+  },
+  {
+   "image": "vwg-0401-0011.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 16
+  },
+  {
+   "image": "vwg-0793-0008.jpg",
+   "det_id": 19,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 18
+  },
+  {
+   "image": "vwg-0509-0004.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 2
+  },
+  {
+   "image": "vwg-0382-0007.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0082-0002.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0114-0001.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0416-0042.jpg",
+   "det_id": 6,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 28
+  },
+  {
+   "image": "vwg-0416-0023.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0509-0001.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 6
+  },
+  {
+   "image": "vwg-0375-0019.jpg",
+   "det_id": 3,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0216-0007.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 4
+  },
+  {
+   "image": "vwg-0920-0011.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 12
+  },
+  {
+   "image": "vwg-0513-0008.jpg",
+   "det_id": 19,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 10
+  },
+  {
+   "image": "vwg-0821-0017.jpg",
+   "det_id": 54,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 76
+  },
+  {
+   "image": "vwg-0840-0001.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0839-0014.jpg",
+   "det_id": 3,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0382-0007.jpg",
+   "det_id": 4,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 4
+  },
+  {
+   "image": "vwg-0509-0008.jpg",
+   "det_id": 21,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 49
+  },
+  {
+   "image": "vwg-0785-0009.jpg",
+   "det_id": 3,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 6
+  },
+  {
+   "image": "vwg-1179-0006.jpg",
+   "det_id": 8,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 7
+  },
+  {
+   "image": "vwg-0793-0004.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 9
+  },
+  {
+   "image": "vwg-0788-0009.jpg",
+   "det_id": 4,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0416-0015.jpg",
+   "det_id": 3,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0698-0006.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 3
+  },
+  {
+   "image": "vwg-0758-0005.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 6
+  },
+  {
+   "image": "vwg-0416-0015.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 5
+  },
+  {
+   "image": "vwg-0416-0005.jpg",
+   "det_id": 10,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 9
+  },
+  {
+   "image": "vwg-0920-0011.jpg",
+   "det_id": 4,
+   "stem_type": "placed",
+   "size": "medium",
+   "plant_id": 15
+  },
+  {
+   "image": "vwg-0514-0007.jpg",
+   "det_id": 7,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 1
+  },
+  {
+   "image": "vwg-0520-0012.jpg",
+   "det_id": 8,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 9
+  },
+  {
+   "image": "vwg-0698-0002.jpg",
+   "det_id": 9,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 8
+  },
+  {
+   "image": "vwg-0853-0004.jpg",
+   "det_id": 0,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 3
+  },
+  {
+   "image": "ave-0230-0016.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 2
+  },
+  {
+   "image": "vwg-0698-0017.jpg",
+   "det_id": 6,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 14
+  },
+  {
+   "image": "vwg-0509-0003.jpg",
+   "det_id": 8,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 2
+  },
+  {
+   "image": "vwg-0514-0004.jpg",
+   "det_id": 10,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 16
+  },
+  {
+   "image": "vwg-0513-0005.jpg",
+   "det_id": 16,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 27
+  },
+  {
+   "image": "vwg-0853-0008.jpg",
+   "det_id": 1,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 3
+  },
+  {
+   "image": "vwg-0513-0007.jpg",
+   "det_id": 13,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 2
+  },
+  {
+   "image": "vwg-0774-0008.jpg",
+   "det_id": 5,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 2
+  },
+  {
+   "image": "vwg-0821-0007.jpg",
+   "det_id": 22,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 35
+  },
+  {
+   "image": "vwg-0071-0010.jpg",
+   "det_id": 3,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 0
+  },
+  {
+   "image": "vwg-0821-0007.jpg",
+   "det_id": 37,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 11
+  },
+  {
+   "image": "vwg-0774-0004.jpg",
+   "det_id": 6,
+   "stem_type": "placed",
+   "size": "small",
+   "plant_id": 28
+  },
+  {
+   "image": "vwg-0515-0002.jpg",
+   "det_id": 2,
+   "stem_type": "at_center",
+   "size": "large",
+   "plant_id": 11
+  },
+  {
+   "image": "vwg-0975-0017.jpg",
+   "det_id": 8,
+   "stem_type": "placed",
+   "size": "large",
+   "plant_id": 18
+  },
+  {
+   "image": "vwg-0698-0019.jpg",
+   "det_id": 1,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 26
+  },
+  {
+   "image": "vwg-0375-0009.jpg",
+   "det_id": 3,
+   "stem_type": "at_center",
+   "size": "medium",
+   "plant_id": 4
+  }
+ ]
+}
