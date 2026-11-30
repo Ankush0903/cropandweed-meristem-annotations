@@ -31,6 +31,11 @@ data/
     audited_{train,val}.csv       fine-tuning targets of FT and KP (image, plant_id)
     all_stem_points_{train,val}.csv   uncleaned targets of the FT-all ablation (image, plant_id)
   splits/{train,val,test}_images.txt   session split, image file names
+  heldout/
+    PROTOCOL.md                   frozen protocol of the confirmatory held-out test (fixed before annotation)
+    sample_ids.csv                the 120 held-out plants (image, plant_id)
+    sample_design.json            how they were drawn (pool, excluded sessions, seed)
+    SHA256SUMS                    checksums of the full local sample file and of the scoring script
   predictions/
     target_points_sampled_plants.csv   target point of every method for the 100 sampled plants
     test_split_aggregates.json         detector metrics and whole-plant grounding rates over all test detections
@@ -87,6 +92,15 @@ One `<method>_x`, `<method>_y` pair per method. If a method returned no point, t
 - **`all_stem_points_*`**: every broadleaf weed with a box diagonal of at least 40 px.
 
 The validation lists keep the first 536 plants in file-name order (`--val_max 536`); this is the same for both lists.
+
+### Held-out test
+
+The 100-plant sample above was also used to choose the label rule, so its results are exploratory. `data/heldout/`
+freezes a confirmatory test before any of its plants were annotated: 120 broadleaf weeds drawn at random, without
+any model output, from the test-split sessions that contributed no plant to the first sample. `PROTOCOL.md` fixes
+the annotation, the methods and checkpoints, the matching rule, the primary endpoint and the statistical tests;
+addenda are appended (never edited) and each is dated before scoring. The commit history records when each part was
+fixed. Annotations and results are added after annotation is complete.
 
 ## Reproducing the results
 
