@@ -53,3 +53,19 @@ Annotators:
 Scoring script (replaces "to be added" above): score_heldout.py, written and tested with random in-box placeholder
 clicks only (no method accuracy on this sample was computed or viewed). Run only after round 1 is complete.
 Methods trained after this protocol was written are frozen in a later addendum, with checkpoint sha256, before scoring.
+
+## Addendum 2 (2026-11-30 16:30 CST), round 1 finished, before any scoring
+Round 1 was completed for all 120 plants (first pass: 71 marked visible, 49 not visible; 37 of the 49 were small,
+40-72 px). Because this hidden rate was far above the exploratory sample's (5 of 100), the annotator re-reviewed the
+plants marked not visible with the unchanged criterion (visible = the point where the youngest leaves emerge can be
+located from above), still blind to every model output on these images; no model had been scored on this sample.
+After the re-review 105 plants are visible and 15 are not (small 38/50, medium 36/38, large 31/32 visible). The
+re-reviewed round 1 is the primary ground truth. The click tool saves in place, so the first pass survives only
+as the counts above (which plants were re-marked was not kept); the paper reports both counts.
+
+## Addendum 3 (2026-11-30 16:37 CST), before any scoring
+The primary endpoint (FT minus C_geo, both frozen in the original protocol) is scored now, with
+`score_heldout.py --primary_only` (only C_geo and FT are computed). Several secondary methods are still training;
+they are frozen with their checkpoint sha256 in Addendum 4 before any secondary comparison is computed. None of them
+can be changed in response to the primary result: their training and checkpoint selection use only the train and
+validation splits, and their test predictions come from the job that trained them.
