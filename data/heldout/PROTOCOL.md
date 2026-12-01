@@ -105,3 +105,16 @@ held-out plant without warning. Those rows are void. Corrections, made before an
 - `score_heldout.py` now drops, with a message, any method that has no target for any held-out image, so no method
   can silently turn into C_geo. The Holm family is the remaining secondary comparisons.
 - Primary endpoint: unchanged (re-run gives an identical file).
+
+## Addendum 6 (2026-12-01 12:07), round 2 done early (deviation)
+Round 2 (the first author again; no second annotator) was clicked on 2026-12-01 12:00-12:06, about 20 h after round 1
+finished (2026-11-30 16:29), not after the 7 days stated in Addendum 1. It used the seed-1002 order, without looking at
+round 1 clicks or any per-plant model output, but after the aggregate held-out results (Addenda 3-5) had been seen.
+Consequences, stated in the paper:
+- The round-1 vs round-2 agreement is intra-annotator repeatability at a 1-day gap; memory of round 1 can make it
+  look better than it is. Inter-annotator agreement is not assessed.
+- Scoring follows the protocol unchanged: round 1 is the primary ground truth, a plant is scored only if visible in
+  both rounds, and the mean of both clicks is a sensitivity analysis. Because the visible set changes, the results on
+  the round-1 visible set (scored before round 2 existed) are kept in results/heldout/round1_only_before_round2 and
+  reported alongside.
+- Round-2 click files, concatenated in sorted file order (sha256): `adc1ca1c2e0226e104f9d6d9edb595d93ebd0364051c67e94006b1611ff99e60`
