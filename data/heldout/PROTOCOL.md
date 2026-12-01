@@ -91,3 +91,17 @@ Methods added after the protocol was written, frozen at the checkpoints selected
   - SegFormer-B2 segmenter (mask centroid): `c2c425c182a09174a65f0af2aff75f1830f31d40964e9b682b5d986dc604026c`
   - Ma et al. 2026 re-implementation (EPA): `f40b1fdcc683b7d8f9474d95f4b30d05e3a8cf1cbb33fcacff17ad4fa4e95ad7`
   - Ma et al. 2026 baseline (no EPA): `311a126760af524d9c069c7363fc9bf78efe918aeaed88b286294fb1faad0913`
+
+## Addendum 5 (2026-11-30 20:57), correction found during the first full scoring
+The first full run of `score_heldout.py` (after Addendum 4) showed four rows identical to C_geo. The P2PNet runs and
+Grounding DINO had per-plant targets only for the exploratory images, and the scorer fell back to C_geo for every
+held-out plant without warning. Those rows are void. Corrections, made before any P2PNet held-out error was computed:
+- P2PNet (all labels) and P2PNet audited v2: held-out targets are built by `p2pnet_heldout.py` from the points each
+  frozen run saved for all 770 test images when it finished (before annotation), with the same assignment rule as
+  `run_cnw_p2pnet.py` (best point > 0.5 inside the YOLO box; inside the plant's CropAndWeed box). No model is rerun.
+  `p2pnet/test_points.csv`: `9eae6f06d7233e1098364b8056db4757ddb99b444544e498d49d3c67d84c6f7b`;
+  `p2pnet-audited-v2/test_points.csv`: `4ee8a727073678cfe29e6cb18f07026fdf06cb2d439637e47c9af12c44bdfb40`.
+- Grounding DINO is not in this protocol and is not scored on the held-out sample.
+- `score_heldout.py` now drops, with a message, any method that has no target for any held-out image, so no method
+  can silently turn into C_geo. The Holm family is the remaining secondary comparisons.
+- Primary endpoint: unchanged (re-run gives an identical file).
