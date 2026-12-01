@@ -69,3 +69,25 @@ The primary endpoint (FT minus C_geo, both frozen in the original protocol) is s
 they are frozen with their checkpoint sha256 in Addendum 4 before any secondary comparison is computed. None of them
 can be changed in response to the primary result: their training and checkpoint selection use only the train and
 validation splits, and their test predictions come from the job that trained them.
+
+## Addendum 4 (2026-11-30 20:52), before any secondary held-out scoring
+Methods added after the protocol was written, frozen at the checkpoints selected on the validation split; scored with the same matching, endpoints and tests as above (all secondary, Holm-corrected together with the other secondary comparisons). The primary endpoint is unchanged. Each model and its predictions for every test image come from the job that trained it; no job read the held-out clicks. Weights (sha256):
+  - FT seed 1: `742eb8075a3fda4980117770134e1cc9c1f59ea6bbef7ad70219f45140238cd1`
+  - FT seed 2: `66e7b139ddc6e429e2ded7c9f6d942b075de6c9109b1c86f97c73a72d14c4616`
+  - FT-all seed 1: `f37dfbefd9e4bfffef30fd7538446f0f034e68cd801fc3eab42d6715dd9645bf`
+  - FT-all seed 2: `fa964e42fb51ac009d3f2b3089676711e2fbafff3e2b13058097f2991906db98`
+  - FT control, off-centre only: `01528094fda199958eff4ee5367c17abd4d71c7a2730b69f29409f756c898188`
+  - FT control, size only: `06d6695404a4ea46b8fbaf4816276d2eba20c8959c3eae8cb4f3c9e68e266bfd`
+  - FT control, count-matched: `bbb8bcbce0b184bdb6afbdded4a0a1a7caed4fa622321fc18cafc8e88124b486`
+  - KP YOLOv8n-pose seed 1: `47a5be1c38510c743d0410d283639b9231f6ac0a860ec1df1e37a25574f70f75`
+  - KP YOLOv8n-pose seed 2: `7278583f6013ac78b345244d69380d330191465f6af65f1f554e3806f8c16d76`
+  - KP YOLOv8m-pose: `6cb1b1cdf89f70760e8827e0ad928793ec6b676716bc0ef95403f0fb2f8f54e4`
+  - KP YOLOv8l-pose: `4e4ebb794104fa5f76e0b79d745fd496bc712744db95f65302f1578c0fd4863d`
+  - KP YOLOv8n-pose, all labels: `d1dfad37789032678eecab6e0ae172f3dd329fb3311ccf115d972bd2473c351b`
+  - P2PNet, audited labels (v2): `36fe2bb637d84c7e060d5a2738c1d4186b6bf5a014945abc46077bf0d9daea6b`
+  - HRNet-W32 heatmap seed 0: `e610cf95004c2ab6404548ee39134f0e0cf2dcd461e70de001c3f69d3b6a0add`
+  - HRNet-W32 heatmap seed 1: `bb62de0f840c54d251c1906ede6d1ef4fb24f48695feb6056ab769f1bf3256ee`
+  - HRNet-W32 heatmap seed 2: `37c28248df492ad77fe1351f2e9dc2f5c6c026c3b4c52ea4e2cf42ca6ebc562e`
+  - SegFormer-B2 segmenter (mask centroid): `c2c425c182a09174a65f0af2aff75f1830f31d40964e9b682b5d986dc604026c`
+  - Ma et al. 2026 re-implementation (EPA): `f40b1fdcc683b7d8f9474d95f4b30d05e3a8cf1cbb33fcacff17ad4fa4e95ad7`
+  - Ma et al. 2026 baseline (no EPA): `311a126760af524d9c069c7363fc9bf78efe918aeaed88b286294fb1faad0913`
