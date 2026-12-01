@@ -1,0 +1,12 @@
+{
+ "image": "ave-0246-0002.jpg",
+ "round": 2,
+ "complete": true,
+ "plants": {
+  "1": {
+   "x": 246.7,
+   "y": 1040.2,
+   "visible": true
+  }
+ }
+}

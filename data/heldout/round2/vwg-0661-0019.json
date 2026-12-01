@@ -1,0 +1,17 @@
+{
+ "image": "vwg-0661-0019.jpg",
+ "round": 2,
+ "complete": true,
+ "plants": {
+  "4": {
+   "x": 857.3,
+   "y": 655.9,
+   "visible": true
+  },
+  "1": {
+   "x": 1441.8,
+   "y": 436,
+   "visible": true
+  }
+ }
+}

@@ -35,11 +35,14 @@ data/
     PROTOCOL.md                   frozen protocol of the confirmatory held-out test (fixed before annotation)
     sample_ids.csv                the 120 held-out plants (image, plant_id)
     sample_design.json            how they were drawn (pool, excluded sessions, seed)
-    SHA256SUMS                    checksums of the full local sample file and of the scoring script
+    SHA256SUMS                    checksums of the full local sample file and of the scoring scripts
+    heldout_annotations.csv       both annotation rounds in one table (120 held-out plants)
+    round1/, round2/              raw output of the click tool, one JSON per image
   predictions/
     target_points_sampled_plants.csv   target point of every method for the 100 sampled plants
     test_split_aggregates.json         detector metrics and whole-plant grounding rates over all test detections
 code/                             pipeline (see "Reproducing the results")
+  revision/                       scripts and Slurm jobs of the revision, as run (see "Revision code")
 ```
 
 ### Identifiers
@@ -99,8 +102,15 @@ The 100-plant sample above was also used to choose the label rule, so its result
 freezes a confirmatory test before any of its plants were annotated: 120 broadleaf weeds drawn at random, without
 any model output, from the test-split sessions that contributed no plant to the first sample. `PROTOCOL.md` fixes
 the annotation, the methods and checkpoints, the matching rule, the primary endpoint and the statistical tests;
-addenda are appended (never edited) and each is dated before scoring. The commit history records when each part was
-fixed. Annotations and results are added after annotation is complete.
+addenda are appended (never edited) and each is dated before the results it affects were computed. The commit
+history records when each part was fixed. Addendum 6 records a deviation: the second round (the same annotator; no
+second annotator was available) was clicked one day after the first instead of after seven days, and after the
+aggregate first-round results had been seen.
+
+`heldout_annotations.csv` has one row per held-out plant: `r1_*` / `r2_*` are the first and second round
+(visible flag and click in original image pixels; empty when not visible). As fixed in the protocol, a plant is
+scored if it is visible in both rounds, round 1 is the ground truth, and the mean of both clicks is a sensitivity
+analysis. `code/revision/score_heldout.py` is the scoring script whose checksum is in `SHA256SUMS`.
 
 ## Reproducing the results
 
@@ -124,6 +134,15 @@ Notes:
 
 - The bootstrap CI of the annotator's median repeatability printed by `reproduce_tables.py` (seed 0) is [1.9, 2.9] px. The value reported in the manuscript, [1.9, 3.0], came from a separate bootstrap run. All other statistics reproduce exactly.
 - Millimetre values use a **nominal** scale of 36/50 × 1100/1920 ≈ 0.41 mm/px. It is derived from the acquisition geometry reported for CropAndWeed (full-frame sensor, 50 mm lens, about 1.1 m height) and is not a calibration.
+
+## Revision code
+
+`code/revision/` holds the scripts added or changed during the revision (held-out test, label controls, extra seeds,
+HRNet, SegFormer, the reimplementation of Ma et al. 2026, P2PNet on audited labels, latency, WeedStemDetection and
+field comparisons) and the Slurm jobs that ran them, exactly as they were run, so that the checksums in
+`data/heldout/SHA256SUMS` can be verified. Unlike the files in `code/`, they have not been moved to `code/paths.py`:
+paths to our cluster are hard-coded at the top of each script and must be edited before use, and they need the
+CropAndWeed data and the trained checkpoints, which are not distributed here.
 
 ## Licences
 

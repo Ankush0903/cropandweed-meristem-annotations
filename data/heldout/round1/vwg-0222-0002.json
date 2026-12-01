@@ -1,0 +1,12 @@
+{
+ "image": "vwg-0222-0002.jpg",
+ "round": 1,
+ "complete": true,
+ "plants": {
+  "0": {
+   "x": 978.7,
+   "y": 589.9,
+   "visible": true
+  }
+ }
+}
